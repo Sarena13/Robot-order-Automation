@@ -1,0 +1,44 @@
+V 0.0.4
+T 2025-10-31T08:20:04.903+00:00
+ID 1|677826f4-b632-11f0-9638-b445067b2961
+I "sys.platform=win32"
+I "python=3.12.11 | packaged by conda-forge | (main, Jun  4 2025, 14:29:09) [MSC v.1943 64 bit (AMD64)]"
+M a:"tasks.py - order_robots_from_RobortSpareBin"
+SR a|0.024
+M c:"Collect tasks"
+M d:"setup"
+M e:""
+P b:c|d|e|e|0
+ST b|0.024
+M f:"regular"
+M g:"\nCollecting task order_robots_from_RobortSpareBin from: d:\\Python level ii\\tasks.py\n"
+C f|g|0.028
+M h:"stderr"
+M i:"2025-10-31 14:05:12,051 - RPA.core.certificates - INFO - Truststore not in use, HTTPS traffic validated against `certifi` package. (requires Python 3.10.12 and 'pip' 23.2.1 at minimum)\n"
+C h|i|7.149
+M k:"get_orders"
+M l:"tasks"
+M m:"d:\\Python level ii\\tasks.py"
+P j:k|l|m|e|26
+M n:"METHOD"
+SE j|n|22.582
+M p:"HTTP.__init__"
+M q:"RPA.HTTP"
+M r:"C:\\ProgramData\\sema4ai\\ht\\ec7e65c_c5e81ff_1c0bc041\\Lib\\site-packages\\RPA\\HTTP.py"
+P o:p|q|r|e|91
+SE o|n|22.582
+M s:"args"
+M t:"tuple"
+M u:"()"
+EA s|t|u
+M v:"kwargs"
+M w:"dict"
+M x:"{}"
+EA v|w|x
+M y:"PASS"
+EE n|y|22.582
+P z:k|l|m|e|27
+M A:"http"
+M B:"HTTP"
+M C:"<RPA.HTTP.HTTP object at 0x0000022145F94A40>"
+AS z|A|B|C|22.582

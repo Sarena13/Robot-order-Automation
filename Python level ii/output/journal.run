@@ -1,0 +1,81 @@
+{"when":1761834609,"controller":"rcc.sema4aicode","event":"start task","detail":"name=Run Task from=d:\\Python level ii\\robot.yaml","comment":"at task environment setup"}
+{"when":1761834609,"controller":"rcc.sema4aicode","event":"environment","detail":"build","comment":"Progress: 00/15 v20.1.1 0.157s Context: \"\" \u003cSARENA\\user@Sarena\u003e [windows_amd64/Microsoft Windows [Version 10.0.26100.6899]]."}
+{"when":1761834609,"controller":"rcc.sema4aicode","event":"environment","detail":"build","comment":"Progress: 01/15 v20.1.1 0.017s Fresh [shared mode] holotree environment d4ee9ce6-8bfe-5462-b057-6ad1fc7a824d. (parent/pid: 18244/5424)"}
+{"when":1761834609,"controller":"rcc.sema4aicode","event":"environment","detail":"build","comment":"Progress: 02/15 v20.1.1 0.017s Holotree blueprint is \"b69ad203ef197eb3\" [windows_amd64 with 7 workers on 8 CPUs from \"conda.yaml\"]."}
+{"when":1761834609,"controller":"rcc.sema4aicode","event":"environment","detail":"build","comment":"Progress: 14/15 v20.1.1 0.433s Restore space from library [with 7 workers on 8 CPUs; with compression: true]."}
+{"when":1761834610,"controller":"rcc.sema4aicode","event":"environment","detail":"build","comment":"Progress: 15/15 v20.1.1 0.900s Fresh holotree done [with 7 workers on 8 CPUs]."}
+{"when":1761834610,"controller":"rcc.sema4aicode","event":"start","detail":"robot","comment":"started"}
+{"when":1761834610,"controller":"rcc.sema4aicode","event":"run","detail":"robot","comment":"task run"}
+{"when":1761834610,"controller":"rcc.sema4aicode","event":"processes","detail":"updated","comment":"count from 0 to 1 ... map[4016:python.exe]"}
+{"when":1761834612,"controller":"rcc.sema4aicode","event":"robot exit","detail":"From rcc \"v20.1.1\" (controller: \"Sema4aiCode\") point of view, \"actual main robot run\" was SUCCESS.","comment":"rcc point of view"}
+{"when":1761834612,"controller":"rcc.sema4aicode","event":"processes","detail":"final","comment":"count: 0"}
+{"when":1761834613,"controller":"rcc.sema4aicode","event":"stop","detail":"robot","comment":"done"}
+{"when":1761863692,"controller":"rcc.sema4aicode","event":"start task","detail":"name=Run Task from=d:\\Python level ii\\robot.yaml","comment":"at task environment setup"}
+{"when":1761863692,"controller":"rcc.sema4aicode","event":"environment","detail":"build","comment":"Progress: 00/15 v20.1.1 0.153s Context: \"\" \u003cSARENA\\user@Sarena\u003e [windows_amd64/Microsoft Windows [Version 10.0.26100.6899]]."}
+{"when":1761863692,"controller":"rcc.sema4aicode","event":"environment","detail":"build","comment":"Progress: 01/15 v20.1.1 0.011s Fresh [shared mode] holotree environment d4ee9ce6-8bfe-5462-b057-6ad1fc7a824d. (parent/pid: 8140/1468)"}
+{"when":1761863692,"controller":"rcc.sema4aicode","event":"environment","detail":"build","comment":"Progress: 02/15 v20.1.1 0.013s Holotree blueprint is \"b69ad203ef197eb3\" [windows_amd64 with 7 workers on 8 CPUs from \"conda.yaml\"]."}
+{"when":1761863693,"controller":"rcc.sema4aicode","event":"environment","detail":"build","comment":"Progress: 14/15 v20.1.1 0.781s Restore space from library [with 7 workers on 8 CPUs; with compression: true]."}
+{"when":1761863694,"controller":"rcc.sema4aicode","event":"environment","detail":"build","comment":"Progress: 15/15 v20.1.1 0.840s Fresh holotree done [with 7 workers on 8 CPUs]."}
+{"when":1761863694,"controller":"rcc.sema4aicode","event":"start","detail":"robot","comment":"started"}
+{"when":1761863694,"controller":"rcc.sema4aicode","event":"run","detail":"robot","comment":"task run"}
+{"when":1761863694,"controller":"rcc.sema4aicode","event":"processes","detail":"updated","comment":"count from 0 to 1 ... map[4116:python.exe]"}
+{"when":1761863705,"controller":"rcc.sema4aicode","event":"robot exit","detail":"From rcc \"v20.1.1\" (controller: \"Sema4aiCode\") point of view, \"actual main robot run\" was SUCCESS.","comment":"rcc point of view"}
+{"when":1761863705,"controller":"rcc.sema4aicode","event":"processes","detail":"final","comment":"count: 0"}
+{"when":1761863707,"controller":"rcc.sema4aicode","event":"stop","detail":"robot","comment":"done"}
+{"when":1761864485,"controller":"rcc.sema4aicode","event":"start task","detail":"name=Run Task from=d:\\Python level ii\\robot.yaml","comment":"at task environment setup"}
+{"when":1761864485,"controller":"rcc.sema4aicode","event":"environment","detail":"build","comment":"Progress: 00/15 v20.1.1 0.141s Context: \"\" \u003cSARENA\\user@Sarena\u003e [windows_amd64/Microsoft Windows [Version 10.0.26100.6899]]."}
+{"when":1761864485,"controller":"rcc.sema4aicode","event":"environment","detail":"build","comment":"Progress: 01/15 v20.1.1 0.013s Fresh [shared mode] holotree environment d4ee9ce6-8bfe-5462-b057-6ad1fc7a824d. (parent/pid: 4900/15768)"}
+{"when":1761864485,"controller":"rcc.sema4aicode","event":"environment","detail":"build","comment":"Progress: 02/15 v20.1.1 0.015s Holotree blueprint is \"b69ad203ef197eb3\" [windows_amd64 with 7 workers on 8 CPUs from \"conda.yaml\"]."}
+{"when":1761864485,"controller":"rcc.sema4aicode","event":"environment","detail":"build","comment":"Progress: 14/15 v20.1.1 0.292s Restore space from library [with 7 workers on 8 CPUs; with compression: true]."}
+{"when":1761864486,"controller":"rcc.sema4aicode","event":"environment","detail":"build","comment":"Progress: 15/15 v20.1.1 0.579s Fresh holotree done [with 7 workers on 8 CPUs]."}
+{"when":1761864486,"controller":"rcc.sema4aicode","event":"start","detail":"robot","comment":"started"}
+{"when":1761864486,"controller":"rcc.sema4aicode","event":"run","detail":"robot","comment":"task run"}
+{"when":1761864486,"controller":"rcc.sema4aicode","event":"processes","detail":"updated","comment":"count from 0 to 1 ... map[3096:python.exe]"}
+{"when":1761881259,"controller":"rcc.sema4aicode","event":"start task","detail":"name=Run Task from=d:\\Python level ii\\robot.yaml","comment":"at task environment setup"}
+{"when":1761881259,"controller":"rcc.sema4aicode","event":"environment","detail":"build","comment":"Progress: 00/15 v20.1.1 0.093s Context: \"\" \u003cSARENA\\user@Sarena\u003e [windows_amd64/Microsoft Windows [Version 10.0.26100.6899]]."}
+{"when":1761881259,"controller":"rcc.sema4aicode","event":"environment","detail":"build","comment":"Progress: 01/15 v20.1.1 0.010s Fresh [shared mode] holotree environment d4ee9ce6-8bfe-5462-b057-6ad1fc7a824d. (parent/pid: 16196/16472)"}
+{"when":1761881259,"controller":"rcc.sema4aicode","event":"environment","detail":"build","comment":"Progress: 02/15 v20.1.1 0.009s Holotree blueprint is \"b69ad203ef197eb3\" [windows_amd64 with 7 workers on 8 CPUs from \"conda.yaml\"]."}
+{"when":1761881260,"controller":"rcc.sema4aicode","event":"environment","detail":"build","comment":"Progress: 14/15 v20.1.1 0.702s Restore space from library [with 7 workers on 8 CPUs; with compression: true]."}
+{"when":1761881261,"controller":"rcc.sema4aicode","event":"environment","detail":"build","comment":"Progress: 15/15 v20.1.1 0.581s Fresh holotree done [with 7 workers on 8 CPUs]."}
+{"when":1761881261,"controller":"rcc.sema4aicode","event":"start","detail":"robot","comment":"started"}
+{"when":1761881261,"controller":"rcc.sema4aicode","event":"run","detail":"robot","comment":"task run"}
+{"when":1761881261,"controller":"rcc.sema4aicode","event":"processes","detail":"updated","comment":"count from 0 to 1 ... map[1996:python.exe]"}
+{"when":1761881271,"controller":"rcc.sema4aicode","event":"robot exit","detail":"From rcc \"v20.1.1\" (controller: \"Sema4aiCode\") point of view, \"actual main robot run\" was SUCCESS.","comment":"rcc point of view"}
+{"when":1761881271,"controller":"rcc.sema4aicode","event":"processes","detail":"final","comment":"count: 0"}
+{"when":1761881272,"controller":"rcc.sema4aicode","event":"stop","detail":"robot","comment":"done"}
+{"when":1761897118,"controller":"rcc.sema4aicode","event":"start task","detail":"name=Run Task from=d:\\Python level ii\\robot.yaml","comment":"at task environment setup"}
+{"when":1761897118,"controller":"rcc.sema4aicode","event":"environment","detail":"build","comment":"Progress: 00/15 v20.1.1 0.263s Context: \"\" \u003cSARENA\\user@Sarena\u003e [windows_amd64/Microsoft Windows [Version 10.0.26200.6899]]."}
+{"when":1761897118,"controller":"rcc.sema4aicode","event":"environment","detail":"build","comment":"Progress: 01/15 v20.1.1 0.018s Fresh [shared mode] holotree environment d4ee9ce6-8bfe-5462-b057-6ad1fc7a824d. (parent/pid: 8108/13180)"}
+{"when":1761897118,"controller":"rcc.sema4aicode","event":"environment","detail":"build","comment":"Progress: 02/15 v20.1.1 0.010s Holotree blueprint is \"b69ad203ef197eb3\" [windows_amd64 with 7 workers on 8 CPUs from \"conda.yaml\"]."}
+{"when":1761897119,"controller":"rcc.sema4aicode","event":"environment","detail":"build","comment":"Progress: 14/15 v20.1.1 0.724s Restore space from library [with 7 workers on 8 CPUs; with compression: true]."}
+{"when":1761897120,"controller":"rcc.sema4aicode","event":"environment","detail":"build","comment":"Progress: 15/15 v20.1.1 0.969s Fresh holotree done [with 7 workers on 8 CPUs]."}
+{"when":1761897120,"controller":"rcc.sema4aicode","event":"start","detail":"robot","comment":"started"}
+{"when":1761897120,"controller":"rcc.sema4aicode","event":"run","detail":"robot","comment":"task run"}
+{"when":1761897120,"controller":"rcc.sema4aicode","event":"processes","detail":"updated","comment":"count from 0 to 1 ... map[2036:python.exe]"}
+{"when":1761897167,"controller":"rcc.sema4aicode","event":"robot exit","detail":"From rcc \"v20.1.1\" (controller: \"Sema4aiCode\") point of view, \"actual main robot run\" was SUCCESS.","comment":"rcc point of view"}
+{"when":1761897167,"controller":"rcc.sema4aicode","event":"processes","detail":"final","comment":"count: 0"}
+{"when":1761897169,"controller":"rcc.sema4aicode","event":"stop","detail":"robot","comment":"done"}
+{"when":1761897651,"controller":"rcc.sema4aicode","event":"start task","detail":"name=Run Task from=d:\\Python level ii\\robot.yaml","comment":"at task environment setup"}
+{"when":1761897651,"controller":"rcc.sema4aicode","event":"environment","detail":"build","comment":"Progress: 00/15 v20.1.1 0.179s Context: \"\" \u003cSARENA\\user@Sarena\u003e [windows_amd64/Microsoft Windows [Version 10.0.26200.6899]]."}
+{"when":1761897651,"controller":"rcc.sema4aicode","event":"environment","detail":"build","comment":"Progress: 01/15 v20.1.1 0.011s Fresh [shared mode] holotree environment d4ee9ce6-8bfe-5462-b057-6ad1fc7a824d. (parent/pid: 5536/12580)"}
+{"when":1761897651,"controller":"rcc.sema4aicode","event":"environment","detail":"build","comment":"Progress: 02/15 v20.1.1 0.024s Holotree blueprint is \"b69ad203ef197eb3\" [windows_amd64 with 7 workers on 8 CPUs from \"conda.yaml\"]."}
+{"when":1761897652,"controller":"rcc.sema4aicode","event":"environment","detail":"build","comment":"Progress: 14/15 v20.1.1 0.311s Restore space from library [with 7 workers on 8 CPUs; with compression: true]."}
+{"when":1761897653,"controller":"rcc.sema4aicode","event":"environment","detail":"build","comment":"Progress: 15/15 v20.1.1 0.784s Fresh holotree done [with 7 workers on 8 CPUs]."}
+{"when":1761897653,"controller":"rcc.sema4aicode","event":"start","detail":"robot","comment":"started"}
+{"when":1761897653,"controller":"rcc.sema4aicode","event":"run","detail":"robot","comment":"task run"}
+{"when":1761897653,"controller":"rcc.sema4aicode","event":"processes","detail":"updated","comment":"count from 0 to 1 ... map[10096:python.exe]"}
+{"when":1761897670,"controller":"rcc.sema4aicode","event":"robot exit","detail":"From rcc \"v20.1.1\" (controller: \"Sema4aiCode\") point of view, \"actual main robot run\" was SUCCESS.","comment":"rcc point of view"}
+{"when":1761897670,"controller":"rcc.sema4aicode","event":"processes","detail":"final","comment":"count: 0"}
+{"when":1761897671,"controller":"rcc.sema4aicode","event":"stop","detail":"robot","comment":"done"}
+{"when":1761897691,"controller":"rcc.sema4aicode","event":"start task","detail":"name=Run Task from=d:\\Python level ii\\robot.yaml","comment":"at task environment setup"}
+{"when":1761897691,"controller":"rcc.sema4aicode","event":"environment","detail":"build","comment":"Progress: 00/15 v20.1.1 0.147s Context: \"\" \u003cSARENA\\user@Sarena\u003e [windows_amd64/Microsoft Windows [Version 10.0.26200.6899]]."}
+{"when":1761897691,"controller":"rcc.sema4aicode","event":"environment","detail":"build","comment":"Progress: 01/15 v20.1.1 0.019s Fresh [shared mode] holotree environment d4ee9ce6-8bfe-5462-b057-6ad1fc7a824d. (parent/pid: 15540/4736)"}
+{"when":1761897691,"controller":"rcc.sema4aicode","event":"environment","detail":"build","comment":"Progress: 02/15 v20.1.1 0.017s Holotree blueprint is \"b69ad203ef197eb3\" [windows_amd64 with 7 workers on 8 CPUs from \"conda.yaml\"]."}
+{"when":1761897691,"controller":"rcc.sema4aicode","event":"environment","detail":"build","comment":"Progress: 14/15 v20.1.1 0.235s Restore space from library [with 7 workers on 8 CPUs; with compression: true]."}
+{"when":1761897692,"controller":"rcc.sema4aicode","event":"environment","detail":"build","comment":"Progress: 15/15 v20.1.1 0.789s Fresh holotree done [with 7 workers on 8 CPUs]."}
+{"when":1761897692,"controller":"rcc.sema4aicode","event":"start","detail":"robot","comment":"started"}
+{"when":1761897692,"controller":"rcc.sema4aicode","event":"run","detail":"robot","comment":"task run"}
+{"when":1761897692,"controller":"rcc.sema4aicode","event":"processes","detail":"updated","comment":"count from 0 to 1 ... map[14132:python.exe]"}
+{"when":1761897710,"controller":"rcc.sema4aicode","event":"robot exit","detail":"From rcc \"v20.1.1\" (controller: \"Sema4aiCode\") point of view, \"actual main robot run\" was SUCCESS.","comment":"rcc point of view"}
+{"when":1761897710,"controller":"rcc.sema4aicode","event":"processes","detail":"final","comment":"count: 0"}
+{"when":1761897711,"controller":"rcc.sema4aicode","event":"stop","detail":"robot","comment":"done"}
